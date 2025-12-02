@@ -1,14 +1,10 @@
 package com.mymkch.MyMKCH.dto;
 
-import com.mymkch.MyMKCH.model.Product;
-import com.mymkch.MyMKCH.model.Sale;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.ManyToOne;
+
+import lombok.Data;
 
 import java.util.UUID;
-
+@Data
 public class SaleDetailDTO {
     private UUID id;
     private String name;

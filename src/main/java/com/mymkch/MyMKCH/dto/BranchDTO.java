@@ -1,14 +1,10 @@
 package com.mymkch.MyMKCH.dto;
 
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import org.hibernate.annotations.CreationTimestamp;
-import org.hibernate.annotations.UpdateTimestamp;
-
+import lombok.Data;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+@Data
 public class BranchDTO {
     private UUID id;
     private String name;

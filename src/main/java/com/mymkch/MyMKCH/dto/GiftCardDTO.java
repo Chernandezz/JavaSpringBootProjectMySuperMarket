@@ -1,14 +1,12 @@
 package com.mymkch.MyMKCH.dto;
 
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import org.hibernate.annotations.CreationTimestamp;
+import lombok.Data;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
 
-public class GifcardDTO {
+@Data
+public class GiftCardDTO {
     private UUID id;
     private String cardNumber;
     private Double balance;

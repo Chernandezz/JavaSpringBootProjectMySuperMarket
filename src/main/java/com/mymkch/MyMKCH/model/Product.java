@@ -17,12 +17,12 @@ public class Product {
     @Column(nullable = false, unique = true)
     private String sku;
     @Column(nullable = false)
-    private int quantity = 0;
+    private Integer quantity = 0;
     @Column(nullable = false)
     private String name;
     private String description;
     @Column(nullable = false)
-    private double price;
+    private Double price;
     private String category;
     private Boolean active = false;
     @CreationTimestamp

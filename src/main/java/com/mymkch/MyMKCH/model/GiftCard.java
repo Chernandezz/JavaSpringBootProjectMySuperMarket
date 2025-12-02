@@ -20,7 +20,6 @@ public class GiftCard {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private UUID id;
-
     private String cardNumber;
     private Double balance;
     private Boolean active;
